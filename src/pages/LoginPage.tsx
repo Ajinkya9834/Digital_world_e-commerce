@@ -92,18 +92,18 @@ export default function LoginPage() {
               {loading ? 'Signing in...' : <>Sign In <ArrowRight className="h-4 w-4" /></>}
             </button>
           </form>
-
+{/* 
           <div className="relative my-6">
             <div className="absolute inset-0 flex items-center"><div className="w-full border-t border-slate-200 dark:border-slate-800" /></div>
             <div className="relative flex justify-center"><span className="bg-white dark:bg-slate-900 px-3 text-xs text-slate-400">or</span></div>
-          </div>
+          </div> */}
 
-          <div className="grid grid-cols-2 gap-3">
+          {/* <div className="grid grid-cols-2 gap-3">
             <button className="btn-outline !py-2.5 text-sm" onClick={() => { login('demo.user@digitalworld.com', 'Demo User'); navigate('/'); }}>
               <span className="font-bold text-primary-600">D</span> Demo Login
             </button>
             <Link to="/signup" className="btn-outline !py-2.5 text-sm">Create Account</Link>
-          </div>
+          </div> */}
         </div>
 
         <p className="mt-6 text-center text-sm text-slate-500">

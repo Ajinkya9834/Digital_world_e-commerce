@@ -26,7 +26,7 @@ export default function Footer() {
               <h3 className="font-display text-2xl font-bold text-white">Stay in the loop</h3>
               <p className="mt-1.5 text-slate-400">Subscribe to get exclusive deals, new arrivals, and tech news.</p>
             </div>
-            <form onSubmit={handleSubscribe} className="flex w-full max-w-md gap-2">
+            <form onSubmit={handleSubscribe} className="flex flex-col md:flex-row w-full max-w-md gap-2">
               <input
                 type="email"
                 required
