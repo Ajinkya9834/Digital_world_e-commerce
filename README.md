@@ -2,6 +2,8 @@
 
 A fully-featured, production-ready e-commerce web application built with React, TypeScript, Tailwind CSS, and Vite. No backend database required — all cart, wishlist, and order data persists in the browser via localStorage.
 
+**Live Demo:** [View Deployed Website](https://digital-world-e-commerce.vercel.app/)
+
 ## Features
 
 ### Shopping
